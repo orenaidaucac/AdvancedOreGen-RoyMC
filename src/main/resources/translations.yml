@@ -1,0 +1,41 @@
+generator_gui:
+   title: "§cChoose a generator!"
+   # if you want to disable the permission, blocks_to_generate or unlock_island_level lore, just leave them empty ""
+   generator_item:
+      displayname: "&6%s"
+      lore_blocks_to_generate: "  &e%d &7Random blocks"
+      lore_unlock_island_level: "  &7Unlock at island level:&e %s"
+      lore_permission: "  &7Permission: &e%s"
+      lore_active: "&aActive"
+      lore_unlocked: "&aUnlocked"
+      lore_locked: "&cNot unlocked yet"
+      lore_chance_format: "&9%s&7: &9%.1f%%"
+      lore_price: "  &7Price: &e%s"
+      lore_click_to_buy: "&7Click to purchase!"
+   action:
+      choosed_generator: "&aYou choosed generator %s!"
+      cant_choose_generator: "&cYou haven't unlocked this generator!"
+      purchase_success: "&aSuccessfully purchased %s for %s!"
+      insufficient_funds: "&cInsufficient funds! Need %s, have %s."
+      insufficient_island_level: "&cYou need island level %d first!"
+      purchase_error: "&cPurchase failed. Contact an admin."
+
+generator_command:
+   no_perms: "&cYou don't have permission! (&aadvancedoregen.showgenerator&c)"
+   must_be_owner: "&cOnly the owner of this Island can change the generator!"
+
+admin:
+   no_perms: "&cYou do not have permission! (&a%s&c)"
+   island_info_not_ssb: "&cSuperiorSkyblock2 hook is not active!"
+   island_info_not_found: "&cNo SuperiorSkyblock2 island found at this location or for player &e%s&c!"
+   island_info_header: "&6&l=== AdvancedOreGen Island Info ==="
+   island_info_uuid: "&7Island UUID: &f%s"
+   island_info_owner: "&7Owner: &e%s"
+   island_info_generator: "&7Active Generator: &a%s"
+   island_info_source_member: "&7Source Member: &b%s &7(&f%s&7)"
+   island_info_permission: "&7Matched Permission: &e%s"
+   island_info_updated: "&7Last Updated: &f%s"
+   island_info_expiry: "&7Earliest Temp Expiry: &d%s"
+   island_info_expiry_none: "None"
+   island_info_status_refreshing: "&7Cache Status: &eRefreshing asynchronously..."
+   island_info_status_ready: "&7Cache Status: &aUp to date"

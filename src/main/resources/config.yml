@@ -1,0 +1,552 @@
+# Here you can define worlds where the generator should not work
+disabled-worlds:
+- world
+- spawn
+
+# AFK mode: Players who stay more than 20 minutes afk would get the defined afk generator
+# remove the '#' to enable this feature.
+# afk-generator-name: afk
+# afk-after-x-seconds: 1200
+
+# command for showing and choosing a generator (permission: advancedoregen.showgenerator)
+show-generator-command: generator
+# whether the /generator command above can only be used on the own island
+show-generator-only-on-own-island: true
+
+# Generator Shop: Allow players to purchase locked generators (requires Vault)
+generator-shop-enabled: false
+
+# water <-> lava fix
+# the water-lava-fix avoid generating ores when water is poured on lava directly and vice-versa
+# set it to false for using custom ore gen's generator behavior
+water-lava-fix: false
+
+# fence generator, allows you to generate cobblestone by placing a fence block instead of lava.
+fence-generator-enabled: true
+
+# Allows to build fast generators (when obsidian is created in vanilla)
+allow-fast-generators: true
+
+# Enables custom blocks for the basalt generator
+enable-basalt-generator: true
+
+# By default, AOG tries to hook with your skyblock plugin.
+force-vanilla-hook: false
+
+# SuperiorSkyblock2 + LuckPerms island cache settings
+island-cache:
+  # Periodically refresh cached islands and check expired temporary permissions (in seconds)
+  refresh-interval-seconds: 30
+  # Periodically save island cache to disk asynchronously (in seconds)
+  save-interval-seconds: 300
+  # Default generator label when an island has no valid cache yet
+  default-generator: "ore_1"
+  # Block SuperiorSkyblock2's IslandGenerateBlockEvent when AdvancedOreGen handles the island
+  override-ssb-generator: true
+
+playerGenerators: []
+generators:
+  generator1:
+    label: ore_1
+    iconMaterial: COBBLESTONE
+    permission: oregen.ore_1
+    unlock_islandLevel: 0
+    conditions:
+      cobblestone: true
+      basalt: false
+    price: 0.0
+    blocks:
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 85.0
+      material: STONE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 10.0
+      material: COAL_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 5.0
+      material: COPPER_ORE
+  generator2:
+    label: ore_2
+    iconMaterial: COAL_ORE
+    permission: oregen.ore_2
+    unlock_islandLevel: 0
+    conditions:
+      cobblestone: true
+      basalt: false
+    price: 0.0
+    blocks:
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 75.0
+      material: STONE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 12.0
+      material: COAL_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 7.0
+      material: COPPER_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 6.0
+      material: IRON_ORE
+  generator3:
+    label: ore_3
+    iconMaterial: COPPER_ORE
+    permission: oregen.ore_3
+    unlock_islandLevel: 0
+    conditions:
+      cobblestone: true
+      basalt: false
+    price: 0.0
+    blocks:
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 65.0
+      material: STONE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 12.0
+      material: COAL_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 8.0
+      material: COPPER_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 10.0
+      material: IRON_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 5.0
+      material: LAPIS_ORE
+  generator4:
+    label: ore_4
+    iconMaterial: IRON_ORE
+    permission: oregen.ore_4
+    unlock_islandLevel: 0
+    conditions:
+      cobblestone: true
+      basalt: false
+    price: 0.0
+    blocks:
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 55.0
+      material: STONE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 12.0
+      material: COAL_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 8.0
+      material: COPPER_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 13.0
+      material: IRON_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 7.0
+      material: LAPIS_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 5.0
+      material: REDSTONE_ORE
+  generator5:
+    label: ore_5
+    iconMaterial: LAPIS_ORE
+    permission: oregen.ore_5
+    unlock_islandLevel: 0
+    conditions:
+      cobblestone: true
+      basalt: false
+    price: 0.0
+    blocks:
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 45.0
+      material: STONE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 11.0
+      material: COAL_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 8.0
+      material: COPPER_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 15.0
+      material: IRON_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 8.0
+      material: LAPIS_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 8.0
+      material: REDSTONE_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 5.0
+      material: GOLD_ORE
+  generator6:
+    label: ore_6
+    iconMaterial: REDSTONE_ORE
+    permission: oregen.ore_6
+    unlock_islandLevel: 0
+    conditions:
+      cobblestone: true
+      basalt: false
+    price: 0.0
+    blocks:
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 36.0
+      material: STONE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 10.0
+      material: COAL_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 7.0
+      material: COPPER_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 16.0
+      material: IRON_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 9.0
+      material: LAPIS_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 9.0
+      material: REDSTONE_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 10.0
+      material: GOLD_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 3.0
+      material: DIAMOND_ORE
+  generator7:
+    label: ore_7
+    iconMaterial: GOLD_ORE
+    permission: oregen.ore_7
+    unlock_islandLevel: 0
+    conditions:
+      cobblestone: true
+      basalt: false
+    price: 0.0
+    blocks:
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 28.0
+      material: STONE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 9.0
+      material: COAL_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 6.0
+      material: COPPER_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 17.0
+      material: IRON_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 10.0
+      material: LAPIS_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 10.0
+      material: REDSTONE_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 13.0
+      material: GOLD_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 6.0
+      material: DIAMOND_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 1.0
+      material: EMERALD_ORE
+  generator8:
+    label: ore_8
+    iconMaterial: DIAMOND_ORE
+    permission: oregen.ore_8
+    unlock_islandLevel: 0
+    conditions:
+      cobblestone: true
+      basalt: false
+    price: 0.0
+    blocks:
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 22.0
+      material: STONE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 8.0
+      material: COAL_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 5.0
+      material: COPPER_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 18.0
+      material: IRON_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 10.0
+      material: LAPIS_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 11.0
+      material: REDSTONE_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 14.0
+      material: GOLD_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 9.0
+      material: DIAMOND_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 3.0
+      material: EMERALD_ORE
+  generator9:
+    label: ore_9
+    iconMaterial: EMERALD_ORE
+    permission: oregen.ore_9
+    unlock_islandLevel: 0
+    conditions:
+      cobblestone: true
+      basalt: false
+    price: 0.0
+    blocks:
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 17.0
+      material: STONE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 7.0
+      material: COAL_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 4.0
+      material: COPPER_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 18.0
+      material: IRON_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 10.0
+      material: LAPIS_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 11.0
+      material: REDSTONE_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 15.0
+      material: GOLD_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 13.0
+      material: DIAMOND_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 5.0
+      material: EMERALD_ORE
+  generator10:
+    label: ore_10
+    iconMaterial: DIAMOND_BLOCK
+    permission: oregen.ore_10
+    unlock_islandLevel: 0
+    conditions:
+      cobblestone: true
+      basalt: false
+    price: 0.0
+    blocks:
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 12.0
+      material: STONE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 6.0
+      material: COAL_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 4.0
+      material: COPPER_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 18.0
+      material: IRON_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 10.0
+      material: LAPIS_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 11.0
+      material: REDSTONE_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 15.0
+      material: GOLD_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 16.0
+      material: DIAMOND_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 8.0
+      material: EMERALD_ORE
+  generator11:
+    label: ore_11
+    iconMaterial: NETHERITE_SCRAP
+    permission: oregen.ore_11
+    unlock_islandLevel: 0
+    conditions:
+      cobblestone: true
+      basalt: false
+    price: 0.0
+    blocks:
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 10.0
+      material: STONE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 4.0
+      material: COAL_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 3.0
+      material: COPPER_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 16.0
+      material: IRON_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 9.0
+      material: LAPIS_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 10.0
+      material: REDSTONE_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 16.0
+      material: GOLD_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 19.0
+      material: DIAMOND_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 12.0
+      material: EMERALD_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 1.0
+      material: ANCIENT_DEBRIS
+  generator12:
+    label: ore_12
+    iconMaterial: ANCIENT_DEBRIS
+    permission: oregen.ore_12
+    unlock_islandLevel: 0
+    conditions:
+      cobblestone: true
+      basalt: false
+    price: 0.0
+    blocks:
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 6.0
+      material: STONE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 3.0
+      material: COAL_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 2.0
+      material: COPPER_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 14.0
+      material: IRON_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 8.0
+      material: LAPIS_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 9.0
+      material: REDSTONE_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 16.0
+      material: GOLD_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 22.0
+      material: DIAMOND_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 17.0
+      material: EMERALD_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 3.0
+      material: ANCIENT_DEBRIS
+  generator13:
+    label: ore_13
+    iconMaterial: NETHERITE_INGOT
+    permission: oregen.ore_13
+    unlock_islandLevel: 0
+    conditions:
+      cobblestone: true
+      basalt: false
+    price: 0.0
+    blocks:
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 4.0
+      material: STONE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 2.0
+      material: COAL_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 1.0
+      material: COPPER_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 12.0
+      material: IRON_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 7.0
+      material: LAPIS_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 8.0
+      material: REDSTONE_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 16.0
+      material: GOLD_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 25.0
+      material: DIAMOND_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 20.0
+      material: EMERALD_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 5.0
+      material: ANCIENT_DEBRIS
+  generator14:
+    label: ore_14
+    iconMaterial: NETHERITE_BLOCK
+    permission: oregen.ore_14
+    unlock_islandLevel: 0
+    conditions:
+      cobblestone: true
+      basalt: false
+    price: 0.0
+    blocks:
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 2.0
+      material: STONE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 1.0
+      material: COAL_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 1.0
+      material: COPPER_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 10.0
+      material: IRON_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 5.0
+      material: LAPIS_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 6.0
+      material: REDSTONE_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 15.0
+      material: GOLD_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 28.0
+      material: DIAMOND_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 24.0
+      material: EMERALD_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 8.0
+      material: ANCIENT_DEBRIS
+  generator15:
+    label: ore_15
+    iconMaterial: NETHER_STAR
+    permission: oregen.ore_15
+    unlock_islandLevel: 0
+    conditions:
+      cobblestone: true
+      basalt: false
+    price: 0.0
+    blocks:
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 1.0
+      material: STONE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 8.0
+      material: IRON_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 4.0
+      material: LAPIS_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 4.0
+      material: REDSTONE_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 14.0
+      material: GOLD_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 32.0
+      material: DIAMOND_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 25.0
+      material: EMERALD_ORE
+    - ==: xyz.spaceio.AdvancedOreGen.GeneratorItem
+      chance: 12.0
+      material: ANCIENT_DEBRIS
+
+# Here you can define a skyblock plugin name that should be tried to load first (useful when having more than one skyblock plugin but wanting to hook into another one)
+# force-hook: FabledSkyBlock

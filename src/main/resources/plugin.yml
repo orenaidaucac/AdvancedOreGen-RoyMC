@@ -1,0 +1,22 @@
+name: AdvancedOreGen
+version: 1.6.76-SNAPSHOT
+description: Controls the Ore-Generator
+author: Linus122
+softdepend: [LuckPerms, Vault, PlaceholderAPI, ASkyBlock, AcidIsland, uSkyBlock, IslandWorld, SkyBlock, BentoBox, SuperiorSkyblock2, FabledSkyBlock, JetsMinions, IridiumSkyblock]
+main: xyz.spaceio.AdvancedOreGen.Main
+api-version: 1.13
+folia-supported: true
+commands:
+   oregen:
+     description: main command of advancedoregen
+     usage: /oregen
+permissions:
+   advancedoregen.admin:
+     description: Allows access to AdvancedOreGen admin commands
+     default: op
+   advancedoregen.admin.islandinfo:
+     description: Allows viewing cached OreGen info of a SuperiorSkyblock2 island
+     default: op
+   advancedoregen.showgenerator:
+     description: Allows opening the generator selection GUI
+     default: true

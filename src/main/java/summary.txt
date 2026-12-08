@@ -1,0 +1,9 @@
+Summary for C:\Users\cutoi\.gemini\antigravity\brain\dcb16193-a3a2-4e6c-8516-bd4900bc21b3\.user_uploaded\media_1793556676085_1481b345.jar
+Decompiled with CFR 0.152
+
+
+xyz.spaceio.hooks.HookBentoBox
+----------------------------
+
+getSkyBlockWorldNames()
+  Exception : java.lang.UnsupportedOperationException
